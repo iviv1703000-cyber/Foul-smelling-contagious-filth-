@@ -1,0 +1,1 @@
+const resolution = 1;
